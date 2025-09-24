@@ -1,0 +1,161 @@
+/* Overall page container */
+.doctor-page {
+  padding: 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #fffaf5; /* light peach background */
+  min-height: 100vh;
+}
+
+/* Title */
+.doctor-page h1 {
+  text-align: center;
+  color: #d67a4d; /* peach/dark orange */
+  margin-bottom: 25px;
+}
+
+/* Form */
+.doctor-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 25px;
+}
+
+.doctor-form input,
+.doctor-form button {
+  padding: 10px;
+  border: 1px solid #f5b895; /* peach border */
+  border-radius: 6px;
+  outline: none;
+  font-size: 14px;
+}
+
+.doctor-form input:focus {
+  border-color: #d67a4d; /* darker peach on focus */
+  box-shadow: 0 0 5px rgba(214, 122, 77, 0.4);
+}
+
+.doctor-form button {
+  background-color: #d67a4d;
+  color: white;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.doctor-form button:hover {
+  background-color: #b86135; /* darker on hover */
+}
+
+/* Table */
+.doctor-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.doctor-table th,
+.doctor-table td {
+  border: 1px solid #f5b895; /* peach border */
+  padding: 12px;
+  text-align: center;
+}
+
+.doctor-table th {
+  background-color: #f9e1d0; /* light peach header */
+  color: #5a2d15;
+}
+
+.doctor-table tr:nth-child(even) {
+  background-color: #fff3ec;
+}
+
+.doctor-table tr:hover {
+  background-color: #ffe7d9; /* hover row effect */
+}
+
+/* Action buttons */
+.action-btn {
+  padding: 6px 10px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  margin: 0 3px;
+  font-size: 13px;
+  transition: all 0.3s ease;
+}
+
+.edit-btn {
+  background-color: #ffb380;
+  color: #5a2d15;
+}
+
+.edit-btn:hover {
+  background-color: #ffa366;
+}
+
+.delete-btn {
+  background-color: #ff756b;
+  color: white;
+}
+
+.delete-btn:hover {
+  background-color: #e45a50;
+}
+
+
+
+
+.doctor-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.doctor-card {
+  background: #fff;
+  padding: 16px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  text-align: center;
+  transition: transform 0.2s ease;
+}
+
+.doctor-card:hover {
+  transform: translateY(-5px);
+}
+
+.doctor-photo {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 12px;
+  border: 3px solid #007bff;
+}
+
+.card-actions {
+  margin-top: 12px;
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+}
+
+.edit-btn {
+  background-color: #ffc107;
+  border: none;
+  padding: 6px 12px;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+.delete-btn {
+  background-color: #dc3545;
+  border: none;
+  padding: 6px 12px;
+  cursor: pointer;
+  border-radius: 6px;
+  color: #fff;
+}

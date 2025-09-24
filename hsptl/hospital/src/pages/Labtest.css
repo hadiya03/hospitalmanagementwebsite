@@ -1,0 +1,67 @@
+/* Container */
+.labtest-container {
+  max-width: 450px;
+  margin: 40px auto;
+  background-color: #fff8f5; /* very light peach */
+  border: 2px solid peachpuff;
+  border-radius: 15px;
+  padding: 25px;
+  box-shadow: 0 4px 8px rgba(255, 218, 185, 0.5);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Title */
+.labtest-title {
+  text-align: center;
+  font-size: 1.8rem;
+  color: #d2691e;
+  margin-bottom: 20px;
+}
+
+/* Form */
+.labtest-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* Label + Input */
+.form-group label {
+  font-weight: 600;
+  color: #a0522d;
+  display: block;
+  margin-bottom: 5px;
+}
+
+.form-group input,
+.form-group select {
+  width: 100%;
+  padding: 10px;
+  border: 1.5px solid peachpuff;
+  border-radius: 8px;
+  outline: none;
+  transition: 0.3s;
+  background: #fff;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+  border-color: #f4a460; /* darker peach on focus */
+  box-shadow: 0 0 5px rgba(244, 164, 96, 0.5);
+}
+
+/* Button */
+.submit-btn {
+  background-color: #f4a460; /* sandy brown */
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.submit-btn:hover {
+  background-color: #d2691e; /* darker brown */
+}
